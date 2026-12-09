@@ -8,7 +8,7 @@
   <img src="https://media1.tenor.com/m/PshaXsSgKdEAAAAC/programming.gif" width="300"/>
 </div>
 
-## 💫 About Me: Certified Code Alchemis
+## 💫 About Me: Slop Artist
 
 > "The only code without bugs is the code you haven't written yet." - Me, prolly
 
